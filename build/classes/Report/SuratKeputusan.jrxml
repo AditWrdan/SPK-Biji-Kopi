@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="698d27c2-6842-4935-b7ac-a0347c39440a">
+	<property name="ireport.zoom" value="1.100000000000001"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="241"/>
+	<queryString>
+		<![CDATA[SELECT 
+  f.*, 
+  (SELECT e.name 
+   FROM evaluation e 
+   WHERE e.position = 2 
+   LIMIT 1) AS evaluator_position_2_name,
+  (SELECT p.name 
+   FROM evaluation e 
+   JOIN positions p ON p.id = e.position 
+   WHERE e.position = 2 
+   LIMIT 1) AS evaluator_position_2_title
+FROM finalresults f
+WHERE f.Rank = '1';]]>
+	</queryString>
+	<field name="id" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="name" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="evaluation" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Deffect" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="KualitasAir" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Warna" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Bau" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="HasilAkhir" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Keterangan" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Rank" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="created_at" class="java.sql.Timestamp">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="updated_at" class="java.sql.Timestamp">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="evaluator_position_2_name" class="java.lang.String"/>
+	<field name="evaluator_position_2_title" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="94" splitType="Stretch">
+			<image>
+				<reportElement uuid="5bc25372-7ddb-4b11-a193-e8b52893abe7" x="37" y="2" width="111" height="90"/>
+				<imageExpression><![CDATA["D:\\Aditya\\SMT 8\\Skripsi Dian\\SPK DIAN\\SPK DIAN\\src\\foto\\logoo.jpg"]]></imageExpression>
+			</image>
+			<staticText>
+				<reportElement uuid="bc910b7c-fa2d-4215-b871-72384f00564a" x="249" y="66" width="100" height="14"/>
+				<textElement textAlignment="Center">
+					<font fontName="Times New Roman"/>
+				</textElement>
+				<text><![CDATA[081287827252]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="387287b5-85a7-45ec-b09e-bc98aedb44f0" x="137" y="37" width="326" height="29"/>
+				<textElement textAlignment="Center">
+					<font fontName="Times New Roman" size="10"/>
+				</textElement>
+				<text><![CDATA[Jl. Raya Cilandak KKO No.13, RT.13/RW.5, Cilandak Tim., Ps. Minggu, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12560]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="6eb59ab5-99f5-4ab9-a201-19db13bec58c" x="126" y="12" width="349" height="33"/>
+				<textElement textAlignment="Center">
+					<font fontName="Times New Roman" size="20" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CAFE KOPI BIL'S ]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="15" splitType="Stretch">
+			<line>
+				<reportElement uuid="695c662d-130d-470d-ac42-723c44b2e16f" x="27" y="6" width="496" height="1"/>
+				<graphicElement>
+					<pen lineStyle="Double"/>
+				</graphicElement>
+			</line>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="86" splitType="Stretch">
+			<staticText>
+				<reportElement uuid="bc910b7c-fa2d-4215-b871-72384f00564a" x="27" y="21" width="245" height="18"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[Nomor: 01/SK-Evaluasi/BIL/V/2025]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="bc910b7c-fa2d-4215-b871-72384f00564a" x="27" y="3" width="222" height="18"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[SURAT EVALUASI KUALITAS BIJI KOPI]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="bc910b7c-fa2d-4215-b871-72384f00564a" x="27" y="38" width="245" height="18"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[Tentang:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="bc910b7c-fa2d-4215-b871-72384f00564a" x="27" y="56" width="245" height="18"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[Evaluasi Kualitas Biji Kopi]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="244" splitType="Stretch">
+			<staticText>
+				<reportElement uuid="bc910b7c-fa2d-4215-b871-72384f00564a" x="43" y="29" width="452" height="18"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[evaluasi terhadap berbagai jenis biji kopi yang telah diuji coba, dengan ini memutuskan:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="bc910b7c-fa2d-4215-b871-72384f00564a" x="71" y="12" width="452" height="18"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[Manajer Operasional Bil’s Caffe, setelah mempertimbangkan kebutuhan mutu produk dan hasil ]]></text>
+			</staticText>
+			<textField>
+				<reportElement uuid="bb9b32bb-f56d-4cab-8c54-f9edcb1d114e" x="20" y="74" width="59" height="20"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="09d863c6-fe4f-41bd-9d6a-0c089f94ce15" x="79" y="74" width="92" height="20"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="7eb87b77-73ec-4d46-a480-7c022ad7f83f" x="171" y="74" width="92" height="20"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{evaluation}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="ecbea926-3d3d-4ced-8f85-794d372d3b18" x="263" y="74" width="92" height="20"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{HasilAkhir}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="02e87de0-4860-463a-92a6-00394ea0947f" x="355" y="74" width="92" height="20"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Keterangan}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="ce0c4934-e355-484e-9a2a-088a152df454" x="447" y="74" width="92" height="20"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Rank}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement uuid="b32be553-0186-4a57-a2bb-4be5536bf6c1" x="20" y="54" width="59" height="20"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ID]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="c11b6bed-daf5-4f4f-a015-27f146a805aa" x="79" y="54" width="92" height="20"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nama Biji]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="3f65b091-cd3f-4176-8c82-2bf0fabd61f2" x="171" y="54" width="92" height="20"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Tim Penilai]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="0c14774e-cede-4d8e-827e-158fa032caf1" x="263" y="54" width="92" height="20"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Hasil Akhir]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="de34c30a-5b43-4d73-9239-60b422e43ba0" x="355" y="54" width="92" height="20"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Keterangan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="314a3dbd-3c41-4dc5-a834-1eb62827a65e" x="447" y="54" width="92" height="20"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Rank]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="bc910b7c-fa2d-4215-b871-72384f00564a" x="43" y="104" width="452" height="18"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[Dengan ketentuan sebagai berikut:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="bc910b7c-fa2d-4215-b871-72384f00564a" x="43" y="122" width="480" height="37"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[1. Jenis biji kopi yang mendapatkan HASIL TERBAIK dinyatakan LAYAK DIGUNAKAN sebagai bahan baku utama penyajian kopi di Bil’s Caffe.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="bc910b7c-fa2d-4215-b871-72384f00564a" x="43" y="159" width="480" height="22"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[2. Biji kopi terpilih akan mulai digunakan terhitung sejak tanggal yang telah ditentukan.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="bc910b7c-fa2d-4215-b871-72384f00564a" x="43" y="181" width="480" height="37"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[3. Evaluasi dilakukan dengan mempertimbangkan standar kualitas rasa, aroma, dan konsistensi produk.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="bc910b7c-fa2d-4215-b871-72384f00564a" x="43" y="218" width="452" height="18"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[Demikian surat keputusan ini dibuat untuk digunakan sebagaimana mestinya.]]></text>
+			</staticText>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="7" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="7" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="223" splitType="Stretch">
+			<staticText>
+				<reportElement uuid="20585797-a4a7-4199-af28-51bfb3e7ed76" x="376" y="22" width="56" height="20"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman"/>
+				</textElement>
+				<text><![CDATA[Jakarta, ]]></text>
+			</staticText>
+			<textField pattern="EEEEE dd MMMMM yyyy">
+				<reportElement uuid="8582823b-b2be-4b2f-b587-fb3c454b6052" x="409" y="22" width="114" height="20"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.text.SimpleDateFormat("EEEE, dd MMMM yyyy", new java.util.Locale("in", "ID")).format(new java.util.Date())]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement uuid="20585797-a4a7-4199-af28-51bfb3e7ed76" x="411" y="42" width="56" height="20"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman"/>
+				</textElement>
+				<text><![CDATA[Manager]]></text>
+			</staticText>
+			<textField>
+				<reportElement uuid="889fd1c0-cc96-472d-be7d-364e4252fd7d" x="370" y="116" width="141" height="20"/>
+				<textElement textAlignment="Center">
+					<font fontName="Times New Roman"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{evaluator_position_2_name}]]></textFieldExpression>
+			</textField>
+		</band>
+	</summary>
+</jasperReport>
